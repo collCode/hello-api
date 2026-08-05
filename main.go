@@ -20,7 +20,7 @@ func main() {
 
 	http.HandleFunc("/", func(w http.ResponseWriter, r *http.Request) {
 		w.Header().Set("Content-Type", "text/plain; charset=utf-8")
-		fmt.Fprintf(w, "Hello ci from Devtron CI/CD Demo\nAPP_ENV=%s\n", appEnv)
+		fmt.Fprintf(w, "Hello ci again from Devtron CI/CD Demo\nAPP_ENV=%s\n", appEnv)
 	})
 
 	http.HandleFunc("/healthz", func(w http.ResponseWriter, r *http.Request) {
